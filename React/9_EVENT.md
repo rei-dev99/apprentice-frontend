@@ -1,0 +1,27 @@
+# イベントに対応できる
+
+## 1. イベントへの応答
+
+「送信する」と書かれたボタンを作成し、クリックされたら「送信しました！」とアラートを表示するコンポーネントを作成してください。
+
+```jsx
+export default function App() {
+  /* ボタンを作成し、クリックされたらアラートを表示してください */
+}
+```
+
+- - -
+
+```jsx
+export default function App() {
+  function handleClick() {
+    alert("送信しました！");
+  }
+
+  return (
+    <button onClick={handleClick}>
+      送信する
+    </button>
+  );
+}
+```
